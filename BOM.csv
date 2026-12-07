@@ -1,0 +1,9 @@
+﻿,Name,Description,Designator,Part Number,Price,Qty
+,Op Amp,FET Operational Amplifier,AR1,,,1
+,Cap,Capacitor,"C1, C3",,,2
+,Cap,Monolith Capacitors / Ceramic Capacitors-DIP CAP_D7.5X5MM_TM 100pF ±5% 2KV SL,C2,,,1
+,LED3,Typical BLUE SiC LED,D1,,,1
+,LED1,Typical RED GaAs LED,"D2, D3, D4, D5, D6, D7, D8, D9",,,8
+,Header 4,"Header, 4-Pin",P1,,,1
+,Res2,Resistor,"R1, R2, R3, R4, R5, R6",,,6
+,ADC-8,Generic 8-Bit A/D Converter,U1,,,1
